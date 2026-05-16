@@ -1,0 +1,12 @@
+[package]
+name = "mini-landing-zone"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+aws-config = { version = "1.8.16", features = ["behavior-version-latest"] }
+aws-sdk-organizations = "1.114.0"
+aws-sdk-sts = "1.103.0"
+clap = { version = "4.6.1", features = ["derive"] }
+tokio = { version = "1.52.3", features = ["full"] }
